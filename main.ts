@@ -5,9 +5,14 @@
  * @fileoverview This program is to calculate the average.
  */
 
-// Calculate the average
-console.log("(56.9 + 89.7 + 90.2)/3 = " + ((56.9 + 89.7 + 90.2) / 3));
+// variables
+let num1: number = 56.9;
+let num2: number = 89.7;
+let num3: number = 90.2;
 
-console.log("The average of the 3 numbers is 78.93")
+// Calculate sum and average
+let sum: number = num1 + num2 + num3;
+let average: number = sum / 3;
 
-console.log("\nDone")
+// Output result
+console.log("The average of " + num1 + ", " + num2 + ", and " + num3 + " is " + average + ".");
